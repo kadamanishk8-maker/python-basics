@@ -1,0 +1,104 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNqUsLRDQhM25LEBAnzTYQw",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/kadamanishk8-maker/python-basics/blob/main/python%20week%201%20task\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Db8_DuyNVd48",
+        "outputId": "01461cef-eea8-49d6-8cfb-5159941ed0aa"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter the first number: 2\n",
+            "Enter the second number: 4\n",
+            "Enter an operator (+, -, *, /): +\n",
+            "Result: 6.0\n"
+          ]
+        }
+      ],
+      "source": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "marks = []\n",
+        "\n",
+        "for i in range(1, 6):\n",
+        "    mark = float(input(f\"Enter marks for subject {i} (out of 100): \"))\n",
+        "    marks.append(mark)\n",
+        "\n",
+        "total = sum(marks)\n",
+        "percentage = total / 5\n",
+        "\n",
+        "if percentage >= 90:\n",
+        "    grade = \"A\"\n",
+        "elif percentage >= 75:\n",
+        "    grade = \"B\"\n",
+        "elif percentage >= 60:\n",
+        "    grade = \"C\"\n",
+        "else:\n",
+        "    grade = \"Fail\"\n",
+        "\n",
+        "print(\"Total marks:\", total, \"out of 500\")\n",
+        "print(\"Percentage:\", percentage, \"%\")\n",
+        "print(\"Grade:\", grade)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "v62BhqaBWZ6c",
+        "outputId": "294aa0f7-0e21-479b-f083-e2755beda3dd"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter marks for subject 1 (out of 100): 84\n",
+            "Enter marks for subject 2 (out of 100): 77\n",
+            "Enter marks for subject 3 (out of 100): 67\n",
+            "Enter marks for subject 4 (out of 100): 98\n",
+            "Enter marks for subject 5 (out of 100): 76\n",
+            "Total marks: 402.0 out of 500\n",
+            "Percentage: 80.4 %\n",
+            "Grade: B\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
